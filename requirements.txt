@@ -1,0 +1,5 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic[email]>=2.7
+pyjwt>=2.8
+mcp[cli]>=1.2,<2
